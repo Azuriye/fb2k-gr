@@ -41,12 +41,12 @@ function refreshImages() {
 }
 
 function fetchGensokyoRadioApi() {
-
+	
 	if (grImgFolder.length === 0 || grImgFilename.length === 0) {
-		utils.ShowPopupMessage("Please check if grImgFolder and grImgFilename are correctly set in the script!");
+		utils.ShowPopupMessage("Please check if grImgFolder and grImgFilename! are correctly set in the script");
 		return
 	}
-
+	
 	var GET = 0;
 	var url = "https://gensokyoradio.net/api/station/playing/";
 	var user_agent = "foobar2000/jscript-panel3";
